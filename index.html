@@ -1,0 +1,2155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Smart Bio-Data Identity Management System (SBIMS) - Reconnect. Restore. Reunite. A humanitarian technology initiative by The Polite Supporters and BellaTECH LTD to reunite displaced families across Northern Nigeria."
+    />
+    <meta
+      name="keywords"
+      content="SBIMS, Nigeria, humanitarian, identity management, biometric, displacement, family reunification, insurgency, Northern Nigeria"
+    />
+    <meta name="author" content="The Polite Supporters" />
+    <meta property="og:title" content="SBIMS - Reconnect. Restore. Reunite." />
+    <meta
+      property="og:description"
+      content="Smart Bio-Data Identity Management System for displaced families in Northern Nigeria"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sbims.thepolitesupporters.org" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SBIMS - Reconnect. Restore. Reunite." />
+    <meta
+      name="twitter:description"
+      content="Smart Bio-Data Identity Management System for displaced families in Northern Nigeria"
+    />
+    <title>
+      SBIMS | Smart Bio-Data Identity Management System - The Polite Supporters
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-content">
+        <div class="loading-logo">
+          <svg
+            width="80"
+            height="80"
+            viewBox="0 0 80 80"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              cx="40"
+              cy="40"
+              r="38"
+              stroke="url(#loadingGradient)"
+              stroke-width="4"
+              stroke-dasharray="240"
+              stroke-dashoffset="0"
+              class="loading-circle"
+            />
+            <path
+              d="M40 20V40L55 47.5"
+              stroke="#D4A017"
+              stroke-width="3"
+              stroke-linecap="round"
+              class="loading-hand"
+            />
+            <defs>
+              <linearGradient
+                id="loadingGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop
+                  offset="0%"
+                  style="stop-color: #0f5132; stop-opacity: 1"
+                />
+                <stop
+                  offset="100%"
+                  style="stop-color: #d4a017; stop-opacity: 1"
+                />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="loading-text">
+          <h2>The Polite Supporters</h2>
+          <div class="loading-bar">
+            <div class="loading-progress"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skip Navigation Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav
+      class="navbar"
+      id="navbar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav-container">
+        <div class="nav-brand">
+          <a href="#home" class="brand-link" aria-label="SBIMS Home">
+            <div class="brand-icon">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  width="32"
+                  height="32"
+                  rx="8"
+                  fill="url(#brandGradient)"
+                />
+                <path
+                  d="M16 8L24 12.5V21.5L16 26L8 21.5V12.5L16 8Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="16"
+                  cy="17"
+                  r="4"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <defs>
+                  <linearGradient
+                    id="brandGradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #0f5132" />
+                    <stop offset="100%" style="stop-color: #1a8a4a" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">SBIMS</span>
+              <span class="brand-subtitle">The Polite Supporters</span>
+            </div>
+          </a>
+        </div>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu" role="menubar">
+          <a href="#problem" class="nav-link" role="menuitem">The Crisis</a>
+          <a href="#solution" class="nav-link" role="menuitem">Our Solution</a>
+          <a href="#features" class="nav-link" role="menuitem">Features</a>
+          <a href="#impact" class="nav-link" role="menuitem">Impact</a>
+          <a href="#funding" class="nav-link" role="menuitem">Funding</a>
+          <a href="#phases" class="nav-link" role="menuitem">Roadmap</a>
+          <a href="#about" class="nav-link" role="menuitem">About</a>
+          <a href="#faq" class="nav-link" role="menuitem">FAQ</a>
+          <a
+            href="https://www.givesendgo.com/re-uniting-displaced-victims-of-insurgen?utm_source=sharelink&utm_medium=copy_link&utm_campaign=re-uniting-displaced-victims-of-insurgen"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-cta"
+            role="menuitem"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              />
+            </svg>
+            Support Mission
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="home" class="hero-section" aria-label="Hero">
+        <div class="hero-background">
+          <div class="hero-overlay"></div>
+          <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+          <div class="hero-container">
+            <div class="hero-badge animate-fade-in">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 6v6l4 2" />
+              </svg>
+              <span>Humanitarian Technology Initiative</span>
+            </div>
+
+            <h1 class="hero-title animate-slide-up">
+              <span class="hero-title-line gold-text">Reconnect.</span>
+              <span class="hero-title-line">Restore.</span>
+              <span class="hero-title-line gold-text">Reunite.</span>
+            </h1>
+
+            <p class="hero-subtitle animate-slide-up delay-200">
+              Building a Smart Bio-Data Identity Management System to Help
+              Reunite Displaced Families Across Northern Nigeria.
+            </p>
+
+            <p class="hero-description animate-slide-up delay-300">
+              During insurgency, violent attacks, and forced migration,
+              thousands of individuals become disconnected from their roots.
+              Families are torn apart, children lose contact with parents, and
+              entire communities scatter without a way to trace their origins.
+              <strong>SBIMS changes that.</strong>
+            </p>
+
+            <div class="hero-cta-group animate-slide-up delay-400">
+              <a href="#solution" class="btn btn-primary">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="M21 21l-4.35-4.35" />
+                </svg>
+                View Project Scope
+              </a>
+              <a
+                href="https://www.givesendgo.com/re-uniting-displaced-victims-of-insurgen?utm_source=sharelink&utm_medium=copy_link&utm_campaign=re-uniting-displaced-victims-of-insurgen"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+                Support The Mission
+              </a>
+            </div>
+
+            <div class="hero-stats animate-slide-up delay-500">
+              <div class="hero-stat">
+                <span class="hero-stat-number" data-count="3.3">0</span
+                ><span>M+</span>
+                <span class="hero-stat-label">Displaced Persons</span>
+              </div>
+              <div class="hero-stat-divider"></div>
+              <div class="hero-stat">
+                <span class="hero-stat-number" data-count="7">0</span>
+                <span class="hero-stat-label">Affected States</span>
+              </div>
+              <div class="hero-stat-divider"></div>
+              <div class="hero-stat">
+                <span>1</span><span>/3</span>
+                <span class="hero-stat-label">Project Phase</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-indicator">
+          <span>Scroll to explore</span>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M12 5v14M5 12l7 7 7-7" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- Problem Section -->
+      <section id="problem" class="problem-section" aria-label="The Crisis">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-red">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+              The Crisis
+            </span>
+            <h2 class="section-title">A Crisis of Identity & Connection</h2>
+            <p class="section-description">
+              Across Northern and Northwestern Nigeria, insurgency has displaced
+              millions, creating a humanitarian crisis that extends beyond
+              physical safety—it's a crisis of identity, belonging, and human
+              connection.
+            </p>
+          </div>
+
+          <div class="problem-grid">
+            <article class="problem-card" data-aos="fade-up">
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #fee2e2, #fecaca)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#dc2626"
+                  stroke-width="2"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="problem-card-tag">3.3M+ Displaced</div>
+              <h3>Mass Displacement</h3>
+              <p>
+                Entire communities flee violence, scattering across regions
+                without documentation or means to prove their origins.
+              </p>
+            </article>
+
+            <article
+              class="problem-card"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #ffedd5, #fed7aa)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#ea580c"
+                  stroke-width="2"
+                >
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="problem-card-tag">Thousands Separated</div>
+              <h3>Family Separation</h3>
+              <p>
+                Children lose parents, spouses become separated, and extended
+                families fragment during chaotic escape from attacks.
+              </p>
+            </article>
+
+            <article
+              class="problem-card"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #fef3c7, #fde68a)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#d97706"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                  />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </div>
+              <div class="problem-card-tag">Critical Gap</div>
+              <h3>Lost Identity Records</h3>
+              <p>
+                Birth certificates, family records, and community documentation
+                are destroyed, leaving individuals without official identity.
+              </p>
+            </article>
+
+            <article
+              class="problem-card"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #fce7f3, #fbcfe8)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#db2777"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </div>
+              <div class="problem-card-tag">Urgent Priority</div>
+              <h3>Children at Risk</h3>
+              <p>
+                Unaccompanied minors face heightened vulnerability to
+                exploitation, trafficking, and permanent family disconnection.
+              </p>
+            </article>
+
+            <article
+              class="problem-card"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #e0e7ff, #c7d2fe)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#4f46e5"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  />
+                </svg>
+              </div>
+              <div class="problem-card-tag">System Gap</div>
+              <h3>Traceability Gap</h3>
+              <p>
+                No existing system effectively traces displaced individuals from
+                state level down to specific villages and communities.
+              </p>
+            </article>
+
+            <article
+              class="problem-card"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div
+                class="problem-card-icon"
+                style="background: linear-gradient(135deg, #f3e8ff, #e9d5ff)"
+              >
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#7c3aed"
+                  stroke-width="2"
+                >
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <div class="problem-card-tag">Cultural Loss</div>
+              <h3>Community Erosion</h3>
+              <p>
+                When people cannot be identified and reconnected, the cultural
+                fabric of entire communities risks permanent dissolution.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solution Section -->
+      <section id="solution" class="solution-section" aria-label="Our Solution">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-green">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              Our Solution
+            </span>
+            <h2 class="section-title">
+              Smart Bio-Data Identity Management System
+            </h2>
+            <p class="section-description">
+              SBIMS is a comprehensive digital identity platform designed to
+              register, verify, and reconnect displaced individuals with their
+              families and communities of origin—even in the most remote and
+              conflict-affected areas.
+            </p>
+          </div>
+
+          <!-- System Architecture Diagram -->
+          <div class="architecture-diagram" data-aos="fade-up">
+            <h3 class="architecture-title">System Architecture</h3>
+            <div class="architecture-flow">
+              <div class="arch-node">
+                <div class="arch-icon">
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="8.5" cy="7" r="4" />
+                    <polyline points="17 11 19 13 23 9" />
+                  </svg>
+                </div>
+                <span>Community Registration</span>
+              </div>
+              <div class="arch-connector">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </div>
+              <div class="arch-node">
+                <div class="arch-icon">
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M12 11c0 3.5-2.5 7-2.5 7S6.5 14.5 6.5 11a5.5 5.5 0 0 1 11 0z"
+                    />
+                    <circle cx="12" cy="11" r="1.5" />
+                  </svg>
+                </div>
+                <span>Biometric Capture</span>
+              </div>
+              <div class="arch-connector">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </div>
+              <div class="arch-node">
+                <div class="arch-icon">
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </div>
+                <span>Secure Storage</span>
+              </div>
+              <div class="arch-connector">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </div>
+              <div class="arch-node">
+                <div class="arch-icon">
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="M21 21l-4.35-4.35" />
+                    <path d="M11 8v6" />
+                    <path d="M8 11h6" />
+                  </svg>
+                </div>
+                <span>Matching Engine</span>
+              </div>
+              <div class="arch-connector">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </div>
+              <div class="arch-node">
+                <div class="arch-icon">
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                    />
+                  </svg>
+                </div>
+                <span>Family Reconnection</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-grid">
+            <div class="solution-card" data-aos="fade-right">
+              <div class="solution-icon green-bg">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <h3>Identity Registration</h3>
+              <ul>
+                <li>Personal biodata collection</li>
+                <li>Family lineage information</li>
+                <li>State of origin records</li>
+                <li>LGA tracking</li>
+                <li>Community & village mapping</li>
+              </ul>
+            </div>
+
+            <div class="solution-card" data-aos="fade-up">
+              <div class="solution-icon blue-bg">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"
+                  />
+                  <circle cx="12" cy="9" r="2.5" />
+                </svg>
+              </div>
+              <h3>Biometric Verification</h3>
+              <ul>
+                <li>Fingerprint recognition</li>
+                <li>Voice pattern identification</li>
+                <li>Color-coded classifications</li>
+                <li>Multi-modal verification</li>
+                <li>Tamper-proof matching</li>
+              </ul>
+            </div>
+
+            <div class="solution-card" data-aos="fade-left">
+              <div class="solution-icon purple-bg">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <circle cx="12" cy="20" r="1" />
+                </svg>
+              </div>
+              <h3>Offline Functionality</h3>
+              <ul>
+                <li>No internet required</li>
+                <li>Local data storage</li>
+                <li>Auto-sync when connected</li>
+                <li>Remote-ready design</li>
+                <li>Infrastructure resilient</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section
+        id="features"
+        class="features-section"
+        aria-label="System Features"
+      >
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-blue">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                />
+              </svg>
+              System Features
+            </span>
+            <h2 class="section-title">Comprehensive Feature Suite</h2>
+            <p class="section-description">
+              Purpose-built tools designed for the unique challenges of identity
+              management in conflict zones.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card" data-aos="zoom-in">
+              <div class="feature-icon emerald">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>Smart Family Mapping</h3>
+              <p>
+                Build comprehensive family trees and lineage connections across
+                generations and locations.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+              <div class="feature-icon blue">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 11c0 3.5-2.5 7-2.5 7S6.5 14.5 6.5 11a5.5 5.5 0 0 1 11 0z"
+                  />
+                  <circle cx="12" cy="11" r="1.5" />
+                </svg>
+              </div>
+              <h3>Biometric Verification</h3>
+              <p>
+                Multi-modal biometric authentication using fingerprints and
+                voice patterns.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+              <div class="feature-icon purple">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"
+                  />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" y1="19" x2="12" y2="23" />
+                  <line x1="8" y1="23" x2="16" y2="23" />
+                </svg>
+              </div>
+              <h3>Voice Recognition</h3>
+              <p>
+                Advanced voice pattern analysis with dialect recognition
+                capabilities.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+              <div class="feature-icon orange">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </div>
+              <h3>Offline Data Capture</h3>
+              <p>
+                Full functionality without internet with automatic
+                synchronization when connected.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+              <div class="feature-icon red">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <h3>Community Records</h3>
+              <p>
+                Granular location data from state to village level with cultural
+                identifiers.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+              <div class="feature-icon indigo">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <h3>Emergency Recovery</h3>
+              <p>
+                Rapid identity recovery system for emergency situations and
+                crisis response.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="600">
+              <div class="feature-icon teal">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <h3>Secure Data Storage</h3>
+              <p>
+                End-to-end encryption with distributed backup systems for data
+                resilience.
+              </p>
+            </div>
+
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="700">
+              <div class="feature-icon pink">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </div>
+              <h3>Humanitarian Integration</h3>
+              <p>
+                API connections with major humanitarian organizations for
+                streamlined support.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact Section -->
+      <section id="impact" class="impact-section" aria-label="Impact Model">
+        <div class="impact-background">
+          <div class="impact-overlay"></div>
+        </div>
+        <div class="section-container">
+          <div class="section-header light">
+            <span class="section-badge badge-gold">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              Impact Model
+            </span>
+            <h2 class="section-title light">How We Create Impact</h2>
+            <p class="section-description light">
+              A systematic approach to restoring identity and reconnecting
+              communities.
+            </p>
+          </div>
+
+          <div class="impact-flow">
+            <div class="impact-step" data-aos="fade-right">
+              <div class="impact-step-number">01</div>
+              <div class="impact-step-content">
+                <h3>Register Communities</h3>
+                <p>
+                  Onboard communities, map family structures, and establish
+                  baseline identity records.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="100">
+              <div class="impact-step-number">02</div>
+              <div class="impact-step-content">
+                <h3>Capture Family Data</h3>
+                <p>
+                  Collect biodata, biometrics, lineage information, and origin
+                  details.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="200">
+              <div class="impact-step-number">03</div>
+              <div class="impact-step-content">
+                <h3>Secure Identity Records</h3>
+                <p>
+                  Encrypt and store identity data with distributed backup
+                  systems for resilience.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="300">
+              <div class="impact-step-number">04</div>
+              <div class="impact-step-content">
+                <h3>Track Displacement Events</h3>
+                <p>
+                  Monitor and record displacement patterns while maintaining
+                  identity linkages.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="400">
+              <div class="impact-step-number">05</div>
+              <div class="impact-step-content">
+                <h3>Match Individuals</h3>
+                <p>
+                  Use biometric engine to match displaced persons with their
+                  registered identities.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="500">
+              <div class="impact-step-number">06</div>
+              <div class="impact-step-content">
+                <h3>Reconnect Families</h3>
+                <p>
+                  Facilitate family reunification through verified identity
+                  matching and communication.
+                </p>
+              </div>
+            </div>
+            <div class="impact-arrow">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </div>
+            <div class="impact-step" data-aos="fade-right" data-aos-delay="600">
+              <div class="impact-step-number">07</div>
+              <div class="impact-step-content">
+                <h3>Restore Communities</h3>
+                <p>
+                  Support community rebuilding by enabling displaced persons to
+                  return with dignity.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Impact Counters -->
+          <div class="impact-counters" data-aos="fade-up">
+            <div class="counter-card">
+              <div class="counter-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div class="counter-value">
+                <span class="counter" data-target="500">0</span><span>+</span>
+              </div>
+              <div class="counter-label">Communities Protected</div>
+            </div>
+            <div class="counter-card">
+              <div class="counter-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </div>
+              <div class="counter-value">
+                <span class="counter" data-target="10000">0</span><span>+</span>
+              </div>
+              <div class="counter-label">Families Reunited</div>
+            </div>
+            <div class="counter-card">
+              <div class="counter-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <div class="counter-value">
+                <span class="counter" data-target="50000">0</span><span>+</span>
+              </div>
+              <div class="counter-label">Identity Records Preserved</div>
+            </div>
+            <div class="counter-card">
+              <div class="counter-icon">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#D4A017"
+                  stroke-width="2"
+                >
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <div class="counter-value">
+                <span class="counter" data-target="200">0</span><span>+</span>
+              </div>
+              <div class="counter-label">Villages Onboarded</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Funding Transparency Section -->
+      <section
+        id="funding"
+        class="funding-section"
+        aria-label="Funding Transparency"
+      >
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-blue">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              Accountability
+            </span>
+            <h2 class="section-title">Funding Transparency Dashboard</h2>
+            <p class="section-description">
+              Every donation supports development milestones with full public
+              accountability.
+            </p>
+          </div>
+
+          <div class="funding-dashboard">
+            <div class="funding-main-card" data-aos="fade-right">
+              <div class="funding-phase-badge">Phase 1: Current Goal</div>
+              <h3>Infrastructure & Framework Development</h3>
+              <div class="funding-amount">
+                <span class="funding-currency">₦</span>
+                <span class="funding-value">11,000,000</span>
+              </div>
+              <div class="funding-usd">~$8,500 USD</div>
+
+              <div class="funding-progress-container">
+                <div class="funding-progress-header">
+                  <span>Progress</span>
+                  <span class="funding-percentage">15%</span>
+                </div>
+                <div class="funding-progress-bar">
+                  <div class="funding-progress-fill" style="width: 15%"></div>
+                </div>
+              </div>
+
+              <div class="funding-milestones">
+                <div class="milestone completed">
+                  <div class="milestone-dot"></div>
+                  <span>Infrastructure Setup</span>
+                </div>
+                <div class="milestone active">
+                  <div class="milestone-dot"></div>
+                  <span>System Architecture</span>
+                </div>
+                <div class="milestone">
+                  <div class="milestone-dot"></div>
+                  <span>Security Framework</span>
+                </div>
+                <div class="milestone">
+                  <div class="milestone-dot"></div>
+                  <span>Pilot Deployment</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="funding-allocation-card" data-aos="fade-left">
+              <h3>Budget Allocation</h3>
+              <div class="allocation-chart" id="allocationChart">
+                <div class="chart-legend">
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #0f5132"
+                    ></span>
+                    <span>Software Architecture (25%)</span>
+                  </div>
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #1e40af"
+                    ></span>
+                    <span>Infrastructure (20%)</span>
+                  </div>
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #7c3aed"
+                    ></span>
+                    <span>Security Systems (20%)</span>
+                  </div>
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #d97706"
+                    ></span>
+                    <span>Development Tools (15%)</span>
+                  </div>
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #dc2626"
+                    ></span>
+                    <span>Biometric Research (12%)</span>
+                  </div>
+                  <div class="legend-item">
+                    <span
+                      class="legend-color"
+                      style="background: #4f46e5"
+                    ></span>
+                    <span>Testing & Pilot (8%)</span>
+                  </div>
+                </div>
+                <div class="chart-visual">
+                  <canvas
+                    id="allocationCanvas"
+                    width="200"
+                    height="200"
+                    aria-label="Budget allocation donut chart"
+                  ></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="funding-principles" data-aos="fade-up">
+            <h3>Our Commitment to Transparency</h3>
+            <div class="principles-grid">
+              <div class="principle-card">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#0F5132"
+                  stroke-width="2"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <h4>Milestone-Based Funding</h4>
+                <p>
+                  Funds allocated to specific, verifiable development milestones
+                  with public tracking.
+                </p>
+              </div>
+              <div class="principle-card">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#1e40af"
+                  stroke-width="2"
+                >
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <h4>Public Updates</h4>
+                <p>
+                  Regular progress reports with technical details and budget
+                  utilization data.
+                </p>
+              </div>
+              <div class="principle-card">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#7c3aed"
+                  stroke-width="2"
+                >
+                  <path d="M12 20V10" />
+                  <path d="M18 20V4" />
+                  <path d="M6 20v-4" />
+                </svg>
+                <h4>Development Tracking</h4>
+                <p>
+                  Transparent monitoring of all activities from code commits to
+                  field testing.
+                </p>
+              </div>
+              <div class="principle-card">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#d97706"
+                  stroke-width="2"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                <h4>Infrastructure-First</h4>
+                <p>
+                  Prioritizing robust, scalable infrastructure over quick fixes
+                  for lasting impact.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Phases / Timeline Section -->
+      <section id="phases" class="phases-section" aria-label="Project Timeline">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-green">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              Roadmap
+            </span>
+            <h2 class="section-title">Implementation Timeline</h2>
+            <p class="section-description">
+              A structured, transparent approach to building and deploying
+              SBIMS.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-line"></div>
+
+            <!-- Phase 1 -->
+            <div class="timeline-item active" data-aos="fade-right">
+              <div class="timeline-marker">
+                <div class="timeline-dot active"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-badge active">
+                  Current Fundraising Goal
+                </div>
+                <div class="timeline-header">
+                  <span class="phase-number">Phase 1</span>
+                  <span class="phase-duration">3-4 Months</span>
+                </div>
+                <h3>Infrastructure & Framework Development</h3>
+                <div class="timeline-budget">
+                  <span class="budget-amount">₦11,000,000</span>
+                  <span class="budget-usd">~$8,500 USD</span>
+                </div>
+                <ul class="timeline-deliverables">
+                  <li>System architecture design</li>
+                  <li>Database framework development</li>
+                  <li>Security model implementation</li>
+                  <li>Biometric integration planning</li>
+                  <li>Offline synchronization framework</li>
+                  <li>Prototype design & testing</li>
+                  <li>Pilot deployment infrastructure</li>
+                </ul>
+                <div class="timeline-progress">
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 15%"></div>
+                  </div>
+                  <span>15% Complete</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="timeline-item" data-aos="fade-left">
+              <div class="timeline-marker">
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-badge">Upcoming</div>
+                <div class="timeline-header">
+                  <span class="phase-number">Phase 2</span>
+                  <span class="phase-duration">4-6 Months</span>
+                </div>
+                <h3>System Development & Community Pilot</h3>
+                <div class="timeline-budget">
+                  <span class="budget-amount placeholder">TBD</span>
+                </div>
+                <ul class="timeline-deliverables">
+                  <li>Software development completion</li>
+                  <li>Fingerprint module integration</li>
+                  <li>Voice recognition integration</li>
+                  <li>Mobile deployment tools</li>
+                  <li>Community registration portal</li>
+                  <li>Pilot testing in selected communities</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="timeline-item" data-aos="fade-right">
+              <div class="timeline-marker">
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-badge">Future Phase</div>
+                <div class="timeline-header">
+                  <span class="phase-number">Phase 3</span>
+                  <span class="phase-duration">6-12 Months</span>
+                </div>
+                <h3>Regional Implementation & Deployment</h3>
+                <div class="timeline-budget">
+                  <span class="budget-amount placeholder">TBD</span>
+                </div>
+                <ul class="timeline-deliverables">
+                  <li>Field deployment across states</li>
+                  <li>Community onboarding program</li>
+                  <li>Staff training & capacity building</li>
+                  <li>NGO integration partnerships</li>
+                  <li>State-wide implementation</li>
+                  <li>Monitoring & evaluation framework</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why This Matters Section -->
+      <section class="why-matters-section" aria-label="Why This Matters">
+        <div class="why-matters-background">
+          <div class="why-matters-overlay"></div>
+        </div>
+        <div class="section-container">
+          <blockquote class="impact-quote" data-aos="fade-up">
+            "When governments struggle to guarantee safety and continuity,
+            communities must develop resilient systems that preserve identity
+            and human connection."
+          </blockquote>
+
+          <div class="values-grid">
+            <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                />
+              </svg>
+              <h3>Family Reunification</h3>
+              <p>
+                Reconnecting separated families through verified identity
+                matching and communication channels.
+              </p>
+            </div>
+            <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path
+                  d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                />
+              </svg>
+              <h3>Heritage Preservation</h3>
+              <p>
+                Documenting and preserving cultural heritage, family histories,
+                and community identities.
+              </p>
+            </div>
+            <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <h3>Human Dignity</h3>
+              <p>
+                Restoring the fundamental human right to identity, belonging,
+                and community connection.
+              </p>
+            </div>
+            <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#D4A017"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                />
+              </svg>
+              <h3>Community Resilience</h3>
+              <p>
+                Building systems that strengthen community bonds and enable
+                post-crisis reconstruction.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section" aria-label="About">
+        <div class="section-container">
+          <div class="about-grid">
+            <!-- The Polite Supporters -->
+            <div class="about-card" data-aos="fade-right">
+              <div class="about-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </div>
+              <h3>The Polite Supporters</h3>
+              <p class="about-role">Humanitarian Nonprofit Initiative</p>
+              <p>
+                The Polite Supporters is a humanitarian-driven nonprofit
+                initiative committed to developing practical, technology-enabled
+                solutions for vulnerable populations affected by conflict,
+                displacement, and social disruption.
+              </p>
+              <p>
+                Our mission is to bridge the gap between technological
+                capability and humanitarian need, creating systems that restore
+                dignity, preserve identity, and rebuild communities.
+              </p>
+              <div class="about-tags">
+                <span>Nonprofit</span>
+                <span>Humanitarian</span>
+                <span>Tech-Driven</span>
+              </div>
+            </div>
+
+            <!-- BellaTECH LTD -->
+            <div class="about-card" data-aos="fade-left">
+              <div class="about-icon blue-icon">
+                <svg
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  <path d="M12 12v.01" />
+                </svg>
+              </div>
+              <h3>BellaTECH LTD</h3>
+              <p class="about-role blue-role">
+                Technical Implementation Partner
+              </p>
+              <p>
+                BellaTECH LTD is the technical implementation partner for SBIMS,
+                responsible for the architecture, engineering, and deployment of
+                the identity management platform.
+              </p>
+              <p>
+                With expertise in biometric systems, distributed databases, and
+                humanitarian technology, BellaTECH brings the technical rigor
+                and innovation necessary for this critical project.
+              </p>
+              <div class="about-tags blue-tags">
+                <span>Technical Partner</span>
+                <span>Engineering</span>
+                <span>Deployment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section
+        id="faq"
+        class="faq-section"
+        aria-label="Frequently Asked Questions"
+      >
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-badge badge-amber">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+              FAQ
+            </span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-accordion">
+            <div class="faq-item" data-aos="fade-up">
+              <button class="faq-question" aria-expanded="false">
+                <span>How does the SBIMS system work?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  SBIMS registers individuals with comprehensive biodata
+                  including biometrics (fingerprints, voice patterns), family
+                  lineage information, and granular origin data from state to
+                  village level. The system can operate offline in remote areas
+                  and synchronizes when connectivity is available.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+              <button class="faq-question" aria-expanded="false">
+                <span>How is personal data protected?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  All data is encrypted end-to-end with multiple security
+                  layers. We implement strict access controls, regular security
+                  audits, and comply with international data protection
+                  standards. Identity data is never shared without explicit
+                  consent.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+              <button class="faq-question" aria-expanded="false">
+                <span>Why use biometric verification?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Biometrics provide the most reliable identification method
+                  when traditional documents are lost or destroyed. Fingerprints
+                  and voice patterns are unique, permanent, and cannot be easily
+                  forged, making them ideal for reunification efforts.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+              <button class="faq-question" aria-expanded="false">
+                <span>Why is offline functionality important?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Many affected communities have limited or no internet
+                  connectivity. Offline capability ensures registration and
+                  verification can happen anywhere, with data synchronizing
+                  automatically when networks become available.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+              <button class="faq-question" aria-expanded="false">
+                <span>How will communities participate?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Communities are central to the process. We work with local
+                  leaders, conduct community sensitization, and train local
+                  personnel to operate the system. Community ownership ensures
+                  sustainability and cultural appropriateness.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+              <button class="faq-question" aria-expanded="false">
+                <span>How will donor funds be used?</span>
+                <svg
+                  class="faq-icon"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  All funds are allocated to specific development milestones
+                  with public tracking. Phase 1 funding covers system
+                  architecture, security infrastructure, biometric research, and
+                  pilot deployment preparation. We provide regular public
+                  updates on all expenditures.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="cta-section" aria-label="Call to Action">
+        <div class="cta-background">
+          <div class="cta-overlay"></div>
+        </div>
+        <div class="section-container">
+          <div class="cta-content" data-aos="fade-up">
+            <h2>
+              Help Build the Foundation Before More Families Lose Their Way.
+            </h2>
+            <p>
+              Support the infrastructure phase that makes reunification
+              possible.
+            </p>
+
+            <div class="cta-buttons">
+              <a
+                href="https://www.givesendgo.com/re-uniting-displaced-victims-of-insurgen?utm_source=sharelink&utm_medium=copy_link&utm_campaign=re-uniting-displaced-victims-of-insurgen"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+                Donate on GiveSendGo
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                  />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <button class="btn btn-outline">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Project Proposal
+              </button>
+              <a
+                href="mailto:contact@thepolitesupporters.org"
+                class="btn btn-ghost"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+                Contact Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  width="32"
+                  height="32"
+                  rx="8"
+                  fill="url(#footerGradient)"
+                />
+                <path
+                  d="M16 8L24 12.5V21.5L16 26L8 21.5V12.5L16 8Z"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="16"
+                  cy="17"
+                  r="4"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <defs>
+                  <linearGradient
+                    id="footerGradient"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" style="stop-color: #0f5132" />
+                    <stop offset="100%" style="stop-color: #1a8a4a" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div>
+              <h4>SBIMS</h4>
+              <p>The Polite Supporters × BellaTECH LTD</p>
+            </div>
+            <p class="footer-description">
+              Reconnect. Restore. Reunite. A humanitarian technology initiative
+              for Northern Nigeria.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#problem">The Crisis</a>
+            <a href="#solution">Our Solution</a>
+            <a href="#features">Features</a>
+            <a href="#impact">Impact Model</a>
+            <a href="#funding">Funding</a>
+            <a href="#faq">FAQ</a>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contact</h4>
+            <p>Email: contact@thepolitesupporters.org</p>
+            <p>Technical: info@bellatech.ng</p>
+            <a
+              href="https://www.givesendgo.com/re-uniting-displaced-victims-of-insurgen?utm_source=sharelink&utm_medium=copy_link&utm_campaign=re-uniting-displaced-victims-of-insurgen"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-cta"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+              GiveSendGo Campaign
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 The Polite Supporters. All rights reserved.</p>
+          <p>
+            Technical Partner: BellaTECH LTD | Smart Bio-Data Identity
+            Management System (SBIMS)
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
